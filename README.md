@@ -20,6 +20,16 @@ Rmagine
   <br />
 </div>
 
+## Origin
+
+This is an independent ROS 2 Jazzy / Gazebo Harmonic continuation of
+[uos/rmagine](https://github.com/uos/rmagine), originally authored by
+Alexander Mock. The ROS 2 Jazzy port and subsequent fixes here are by
+[Sotiris Aspragkathos](https://github.com/sotomotocross), not affiliated
+with the original author. See [MIGRATION_HANDOFF.md](https://github.com/sotomotocross/radarays_ros/blob/main/MIGRATION_HANDOFF.md)
+(in the `radarays_ros` repo) for the full story of why this continues here
+independently rather than as an open pull request.
+
 ## Description
 
 Rmagine is a library for fast and accurate simulation of range sensors in large 3D environments using ray tracing.
